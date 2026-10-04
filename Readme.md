@@ -1,14 +1,14 @@
 # Личный проект «Кекстаграм»
 
 * Студент: [Ярослав Василенко](https://up.htmlacademy.ru/univer-js1/6/user/2632005).
-* Наставник: `Неизвестно`.
+* Наставник: `Александр Сударев`.
 
 ---
 
 _Не удаляйте и не изменяйте самовольно файлы и папки:_
 _`.editorconfig`, `.eslintrc`, `.gitattributes`, `.gitignore`, `package-lock.json`, `package.json`., `.github`_
 
----
+
 
 [Как работать с Git на проекте](Contributing.md) | [Как работать над проектом](Workflow.md)
 
